@@ -70,4 +70,8 @@ Autor: Victor Mazurov
 <img width="3507" height="2480" alt="wohnstandorte_bild" src="https://github.com/user-attachments/assets/2c632830-2ea8-4791-8c3a-f8b9aa45142e" />
 
 
+Ergänzug der Karte durch das Kriterium "Mittlere Neigung höchstens 3°":
+Hierbei wurde die Zonenstatistik genutzt, um den Mittelwert bzw. den Durchschnittswert aller im Polygon liegenden Pixel zu berechnen. Ein Gebiet kann also steile Stellen (z. B. 7°) enthalten, solange der Rest der Fläche so flach ist, dass der Gesamtdurchschnitt bei höchstens 3° liegt. Da Berlin meist eben ist, entfällt mit der dem Kriterium der mittleren Hangneigung bloß eine Fläche (in Berlin-Mahlsdorf).
+
+<img width="3507" height="2480" alt="wohnstandorte_berlin2" src="https://github.com/user-attachments/assets/7c292962-febf-4ff0-8ed9-fd85a9a8e2ca" />
 
