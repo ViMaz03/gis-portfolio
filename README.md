@@ -29,6 +29,7 @@ Autor: Victor Mazurov
 <img width="3507" height="2480" alt="karte_berlin" src="https://github.com/user-attachments/assets/1009f7f1-bd44-41a9-8ada-97b06b70900f" />
 
 
+
 Reflexion: Objektiv betrachtet?
 
 Für diese Aufgabe sollte ich in QGIS eine Karte der Berliner Planungsräume (2019) nachbauen, die vier Darstellungen derselben Bevölkerungsdaten nebeneinander zeigt: die absolute Einwohnerzahl nach Jenks und die Bevölkerungsdichte nach Jenks, Quantilen und gleichen Intervallen. Dazu kamen eine eigene Farbrampe und zwei Maßstäbe.
@@ -37,6 +38,36 @@ Die meiste Zeit hat nicht die Karte gekostet, sondern die Daten. Beim Verknüpfe
 
 Inhaltlich zeigt der Vergleich, wie stark Bezugsgröße und Klassifizierung den Eindruck bestimmen. Die absolute Einwohnerzahl täuscht, weil große Randräume dunkel erscheinen, obwohl sie dünn besiedelt sind. Erst die Dichte (Einwohner/km²) zeigt die hohe Verdichtung der Innenstadt. Auch die Klassifizierung verändert das Bild: Bei gleichen Intervallen fallen die meisten Räume in die untersten Klassen, die Karte wirkt hell. Bei Quantilen erscheinen weite Teile Berlins dunkel, weil schon Werte ab etwa 15.400 Einwohner/km² zur obersten Klasse zählen. Dieselben Daten erzeugen also unterschiedliche Aussagen, das Fragezeichen im Titel ist deshalb berechtigt.
 
+Quellen
+© OpenStreetMap-Mitwirkende (ODbL)
+Geoportal Berlin
+Autor Victor Mazurov
+
 <img width="3519" height="2480" alt="Berlin_lor_drucklayout" src="https://github.com/user-attachments/assets/e2eb2c85-0afd-412d-b057-c17cb96f377e" />
+
+
+
+Standortanalyse: Wo könnte in Berlin neuer Wohnraum entstehen?
+
+Fragestellung: Ich wollte herausfinden, welche unbebauten Flächen in Berlin sich für Wohnungsbau eignen könnten.
+
+Vorgehen: Als Grundlage habe ich Freiflächen aus OpenStreetMap genommen (Brachflächen, Rohbauland, Wiesen, Acker, Rasen) und dann Schritt für Schritt Flächen aussortiert: Parks, Natur- und Landschaftsschutzgebiete und alles, was zu nah an Autobahnen (mind. 200 m Abstand) und Hauptstraßen (mind. 100 m Abstand) liegt. Übrig geblieben sind nur Flächen, die höchstens 500 m von einer Haltestelle (Bahn oder Bus) entfernt sind und mindestens 1 ha groß sind.
+
+Karte: Weil die Flächen auf einer Karte von ganz Berlin kaum zu erkennen waren, habe ich eine Übersichtskarte mit drei Detailausschnitten gebaut, in denen sich die Ergebnisse häufen. Die Übersichtskarten enthalten Berlin-Süd, Berlin-Nordost und Berlin-Nordwest. 
+
+Was mir aufgefallen ist: Die meisten geeigneten Flächen liegen am Stadtrand. Im dicht bebauten Zentrum bleibt fast nichts übrig. Das passt zu dem, was man erwarten würde, denn dort gibt es kaum freie Flächen. Wichtige Ausnahmen von Standorten die nah an der Innenstadt sind, wären der ehemalige Flughafen Tempelhof und Tegel, wo aufgrund der derzeitigen Freiflächen dies möglich ist.
+
+Einschränkungen:
+
+OSM ist nicht überall vollständig, und manche Flächen sind grob eingezeichnet. Deshalb sind einzelne Ergebnisse vermutlich keine echten Baugrundstücke.
+Um schmale Streifen entlang von Straßen loszuwerden, habe ich alle Flächen um 20 m verkleinert. Dadurch sind die Flächen kleiner dargestellt, als sie in Wirklichkeit sind, und der Größenfilter wirkt etwas strenger.
+Die Abstände (100m, 200 m, 500 m) sind eigene Annahmen. Mit anderen Werten sähe das Ergebnis anders aus.
+Nicht berücksichtigt habe ich zum Beispiel Eigentumsverhältnisse, Baurecht oder Bodenrichtwerte.
+
+Daten: © OpenStreetMap-Mitwirkende (ODbL), Geoportal Berlin (Landesgrenze, Schutzgebiete), Koordinatensystem ETRS89 / UTM 33N (EPSG:25833).
+Autor: Victor Mazurov
+
+<img width="3507" height="2480" alt="wohnstandorte_bild" src="https://github.com/user-attachments/assets/2c632830-2ea8-4791-8c3a-f8b9aa45142e" />
+
 
 
