@@ -75,3 +75,8 @@ Hierbei wurde die Zonenstatistik genutzt, um den Mittelwert bzw. den Durchschnit
 
 <img width="3507" height="2480" alt="wohnstandorte_berlin2" src="https://github.com/user-attachments/assets/7c292962-febf-4ff0-8ed9-fd85a9a8e2ca" />
 
+Ergänzung der Karte durch das Kriterium "Maximale Hangneigung von 1%":
+Hierbei wurde der Rasterrechner benutzt: Man hat zunächst nur ein Rasterbild mit den Werten 1 (trifft zu, ≤ 1 %) und 0 (trifft nicht zu, > 1 %). Man prüft dabei jedes Rasterpixel für sich. Um damit weiterzuarbeiten (z. B. um die Flächengröße zu berechnen oder es mit anderen Vektorlayern zu verschneiden), muss man es erst in einen Vektorlayer umwandeln.
+Das Ergebnis war dann, dass im Vergleich zur Karte ohne dem Hangkriterium, mehr Flächen entfielen. Dies hat damit zu tun, dass mit 1% Hangneigung die angeforderten Flächen relativ eben sein müssen und keine steilere Neigung als 1% innerhalb der Fläche sein sollte.
+
+<img width="3507" height="2480" alt="wohnstandorte_hang" src="https://github.com/user-attachments/assets/af351291-43c9-49a4-b4a5-82685d3b9e6d" />
