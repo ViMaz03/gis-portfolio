@@ -1,4 +1,6 @@
-Wo Berlin ungleich ist: Sozialstruktur nach Planungsräumen
+# EP 01
+
+## Wo Berlin ungleich ist: Sozialstruktur nach Planungsräumen
 
 Thematische Karte der sozialen Lage in Berlin, erstellt mit QGIS. Die Statusklasse (hoch, mittel, niedrig, sehr niedrig) wird nur auf bebauten Wohnflächen gezeigt, Wälder, Seen und Freiflächen bleiben grau.
 
@@ -30,7 +32,7 @@ Autor: Victor Mazurov
 
 
 
-Reflexion: Objektiv betrachtet?
+## Reflexion: Objektiv betrachtet?
 
 Für diese Aufgabe sollte ich in QGIS eine Karte der Berliner Planungsräume (2019) nachbauen, die vier Darstellungen derselben Bevölkerungsdaten nebeneinander zeigt: die absolute Einwohnerzahl nach Jenks und die Bevölkerungsdichte nach Jenks, Quantilen und gleichen Intervallen. Dazu kamen eine eigene Farbrampe und zwei Maßstäbe.
 
@@ -45,9 +47,23 @@ Autor Victor Mazurov
 
 <img width="3519" height="2480" alt="Berlin_lor_drucklayout" src="https://github.com/user-attachments/assets/e2eb2c85-0afd-412d-b057-c17cb96f377e" />
 
+# EP 02
+## Georeferenzierung & Digitalisierung
 
+In diesem Projekt habe ich mit QGIS den historischen Stadtplan von Berlin aus dem Jahr 1833 bearbeitet. Die Aufgabe bestand aus zwei Teilen: Ich sollte die Fläche der Stadt innerhalb der Stadtmauer bestimmen und für die Objektkategorie „Kirche“ ein eigenes Datenbankschema entwerfen, mit dem ich mehrere Kirchen als Punkte digitalisiere.
 
-Standortanalyse: Wo könnte in Berlin neuer Wohnraum entstehen?
+Zuerst habe ich den eingescannten Plan mit 9 Passpunkten georeferenziert. Danach habe ich das Stadtgebiet anhand der roten Grenzlinie auf dem Plan eingegrenzt und dieses Gebiet als Polygon digitalisiert. Sie beträgt etwa 13,65 km². Für die 5 ausgewählten Kirchen habe ich ein Shapefile-Layer mit sieben Feldern angelegt, darunter der heutige und frühere Name, der heutige Stadtteil, Konfession, Baujahr, die heutige Nutzung und ob es noch erhalten ist.
+
+<img width="1622" height="836" alt="AdobeExpressPhotos_65b806c16e304f7aa4e486f7a9db1ebd_CopyEdited" src="https://github.com/user-attachments/assets/4ddb6504-c3dd-44ea-ae85-efe144b918c5" />
+
+Die Georeferenzierung ermöglicht es, historische Karten in ein modernes GIS einzupassen und mit aktuellen Satellitenbildern zu vergleichen. Sie ist aber mit viel Handarbeit verbunden, und die Genauigkeit hängt von der Anzahl und gleichmäßigen Verteilung der Passpunkte ab. Bei so alten Karten ist es außerdem schwierig, geeignete Punkte zu finden, weil Kriegszerstörungen und der Umbau der Stadt viele Gebäude verändert haben.
+
+Quellen
+Berlin (1833), David Rumsey Map Collection (Historische Berlin-Karte) 
+Google Satellite (Zur Bestimmung der Passpunkte)
+
+# EP 03
+## Standortanalyse: Wo könnte in Berlin neuer Wohnraum entstehen?
 
 Fragestellung: Ich wollte herausfinden, welche unbebauten Flächen in Berlin sich für Wohnungsbau eignen könnten.
 
@@ -64,7 +80,7 @@ Um schmale Streifen entlang von Straßen loszuwerden, habe ich alle Flächen um 
 Die Abstände (100m, 200 m, 500 m) sind eigene Annahmen. Mit anderen Werten sähe das Ergebnis anders aus.
 Nicht berücksichtigt habe ich zum Beispiel Eigentumsverhältnisse, Baurecht oder Bodenrichtwerte.
 
-Daten: © OpenStreetMap-Mitwirkende (ODbL), Geoportal Berlin (Landesgrenze, Schutzgebiete), Koordinatensystem ETRS89 / UTM 33N (EPSG:25833).
+Quellen: © OpenStreetMap-Mitwirkende (ODbL), Geoportal Berlin (Landesgrenze, Schutzgebiete), Koordinatensystem ETRS89 / UTM 33N (EPSG:25833).
 Autor: Victor Mazurov
 
 <img width="3507" height="2480" alt="wohnstandorte_bild" src="https://github.com/user-attachments/assets/2c632830-2ea8-4791-8c3a-f8b9aa45142e" />
