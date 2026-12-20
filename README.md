@@ -43,7 +43,7 @@ Inhaltlich zeigt der Vergleich, wie stark Bezugsgröße und Klassifizierung den 
 Quellen
 © OpenStreetMap-Mitwirkende (ODbL)
 Geoportal Berlin
-Autor Victor Mazurov
+Autor: Victor Mazurov
 
 <img width="3519" height="2480" alt="Berlin_lor_drucklayout" src="https://github.com/user-attachments/assets/e2eb2c85-0afd-412d-b057-c17cb96f377e" />
 
@@ -61,6 +61,7 @@ Die Georeferenzierung ermöglicht es, historische Karten in ein modernes GIS ein
 Quellen
 Berlin (1833), David Rumsey Map Collection (Historische Berlin-Karte) 
 Google Satellite (Zur Bestimmung der Passpunkte)
+Autor: Victor Mazurov
 
 # EP 03
 ## Standortanalyse: Wo könnte in Berlin neuer Wohnraum entstehen?
